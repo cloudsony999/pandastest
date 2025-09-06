@@ -1,0 +1,5 @@
+f=open('info.txt','r')
+print(f.read(10))
+print('*'*40)
+print(f.read(34))
+f.close()

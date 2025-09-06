@@ -1,0 +1,5 @@
+welcome to python
+lets learn list
+lets learn tuple
+lets learn pandas
+lets learn numpy
